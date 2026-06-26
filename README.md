@@ -1,2 +1,3 @@
-# aoo-group-sales-dashboard
-Interactive sales performance dashboard analyzing product, regional, and discount band performance to support data-driven business decisions using Power BI.
+This project presents an interactive Sales Performance Dashboard developed to analyze sales performance across products, countries, and discount bands. The dashboard provides key insights into revenue growth, product performance, sales targets, and yearly trends to support data-driven decision-making.
+The analysis reveals top-performing products, evaluates the impact of discount levels on units sold, and compares actual sales against projected targets. Through interactive visualizations, stakeholders can monitor business performance, identify growth opportunities, and make informed strategic decisions.
+Tools used in this project include Power BI, Power Query, DAX, and data visualization techniques.
